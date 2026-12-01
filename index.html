@@ -2,19 +2,33 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
     <style>
       @import "./src/style.css";
     </style>
     <title>JSDev</title>
   </head>
   <body>
-    <h1>Alright. You're set.</h1>
-      <h2 class="tintedBlackLeft">Now build something amazing!</h2>
-      <p>JS in FM is amazing</p>
-    <button type="button">Click Me!</button>
+    <table id="sheetsTable" class="display">
+      <thead>
+          <tr>
+              <th>Sheet Name</th>
+              <th>Sheet ID</th>
+          </tr>
+      </thead>
+      <tbody>
+      </tbody>
+  </table>
 
     <script type="module">
       import "./src/index.js";
     </script>
   </body>
 </html>
+
+
+
+
+
